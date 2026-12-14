@@ -22,6 +22,7 @@
 	const widthButtons = Array.from(document.querySelectorAll(".view-options [data-width]"));
 	const viewButtons = Array.from(document.querySelectorAll(".view-options [data-view]"));
 
+
 	function render() {
 		const { width, view } = container.dataset;
 		container.style.setProperty("--block-width", `${width}px`);
