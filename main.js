@@ -16,7 +16,7 @@ let options = {
 		referrerPolicy: "no-referrer",
 	},
 };
-
+// using fetch function to get data
 const fetch_json = (link, options) =>
 	fetch(link, options).then((r) => r.json());
 const get_channel = (slug) => {
@@ -70,6 +70,8 @@ const channel = (c) => `
 		</p>
 	</a>
 `;
+
+// every element in are.na api like image and link has a different 
 
 let force = "force=true&";
 // let force = ''
