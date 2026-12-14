@@ -6,7 +6,8 @@ import { cacheBlocks, getChannelContents, getChannelInfo } from "./arena.js";
 import { renderChannel, wrapPage } from "./page.js";
 import { createRssItems, renderRss } from "./rss.js";
 import { copyDir, readJson, sortByPosition, writeFile, writeJson } from "./utils.js";
-import { S } from "../markdown-it/uc-micro.js";
+
+//imports from my nodes (filepaths), and then importing some of my other files
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
