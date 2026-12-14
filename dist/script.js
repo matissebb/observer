@@ -16,12 +16,12 @@
 		try {
 			localStorage.setItem(key, value);
 		} catch {
+			// Storage may be unavailable (private mode, disabled cookies).
 		}
 	};
 
 	const widthButtons = Array.from(document.querySelectorAll(".view-options [data-width]"));
 	const viewButtons = Array.from(document.querySelectorAll(".view-options [data-view]"));
-
 
 	function render() {
 		const { width, view } = container.dataset;
