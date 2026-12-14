@@ -16,7 +16,6 @@
 		try {
 			localStorage.setItem(key, value);
 		} catch {
-			// Storage may be unavailable (private mode, disabled cookies).
 		}
 	};
 
